@@ -1,0 +1,12 @@
+{
+    "keys": [
+        {
+            "n": "51urKoDzyiT5HSeNQ2HhU43r4U4c8hxjswOq73syYFs06EXh8uYmxUkcJSp4ta4EsI2CD0dlx1WAJmxTRGEVylimV6cZW6xniFr4o-U9HS8NqTFrK1wAeV_MbAcElhdu2bIHmR7PPUpqBAKRD1oPmFfeYSqxg5lPi87eIX1W2zznepKNZviskOOVpVxeiZgITDAoCmL1MIJfx8duPhjB0cF1fBXg0o4-OE4jaKH03EqQrBzsX8XQOUGKLBdMmz6lTzi3PlzCCS07GuYl2__uuDGgAgCjL9Mf28_eWcJSH5bJQMUI2HfVMB0I8OE3b7CDO4raBtY9b70P_7G6CLuYBQ",
+            "e": "AQAB",
+            "kty": "RSA",
+            "kid": "ser4ph-key-01",
+            "use": "sig",
+            "alg": "RS256"
+        }
+    ]
+}
